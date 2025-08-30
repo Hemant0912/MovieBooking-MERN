@@ -1,0 +1,443 @@
+.heroBg {
+  width: 100%;
+  background: linear-gradient(to right, #f8d7da, #f1f1f1); /* light red to light grey */
+  padding: 3rem 2vw;
+  box-sizing: border-box;
+}
+
+.hero {
+  max-width: 900px;
+  margin: 0 auto;
+  border-radius: 12px;
+  text-align: center;
+  color: #4a2c2c;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  color: #b71c1c;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  color: #5e4a4a;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ctaButton {
+  background-color: #a71d2a;
+  color: white;
+  font-weight: 600;
+  padding: 0.85rem 2.5rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1.15rem;
+  transition: background-color 0.3s ease;
+  margin-top: 1.5rem;
+  box-shadow: 0 4px 15px rgba(167, 29, 42, 0.5);
+}
+
+.ctaButton:hover {
+  background-color: #7f151f;
+  box-shadow: 0 6px 20px rgba(127, 21, 31, 0.7);
+}
+
+.trendingSection {
+  background: linear-gradient(to right, #f8d7da, #d3d3d3); /* light red to grey */
+  padding: 4rem 2rem;
+  border-radius: 12px;
+  margin: 2rem 0;
+  color: #333;
+  box-sizing: border-box;
+}
+
+.trendingHeading {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #c62828;
+  margin-bottom: 2rem;
+}
+
+.movieGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.movieCard {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 220px;
+  text-align: center;
+  padding: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.movieCard:hover {
+  transform: translateY(-5px);
+}
+
+.movieCard img {
+  width: auto;        /* keep natural aspect ratio */
+  max-width: 150px;   /* smaller max width */
+  height: 100px;      /* smaller fixed height */
+  border-radius: 8px;
+  margin: 0 auto 1rem; /* center horizontally and add margin below */
+  display: block;
+  object-fit: cover;
+}
+
+
+.movieCard h3 {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: #b71c1c;
+}
+
+.movieCard p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.infoSection {
+  margin-top: 4rem;
+  padding: 2rem;
+  background-color: #2d2d2d; /* dark grey */
+  border-radius: 12px;
+  color: #fff;
+  text-align: center;
+}
+
+.listShowBlock h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  color: #ffcc00;
+}
+
+.listShowBlock p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #cccccc;
+}
+
+.contactButton {
+  padding: 0.6rem 1.2rem;
+  background-color: #d32f2f;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contactButton:hover {
+  background-color: #c62828;
+}
+
+.supportBlocks {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.supportItem {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  background: #3a3a3a;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #fff;
+  min-width: 260px;
+  justify-content: center;
+}
+
+.iconBox {
+  width: 24px;
+  height: 24px;
+  background-color: #ffcc00;
+  border-radius: 50%;
+}
+
+.updateSection {
+  margin: 2rem 0;
+  padding: 1rem;
+  background-color: #252525;
+  border-radius: 10px;
+  color: #e0e0e0;
+}
+
+.updateSection h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #ffcc00;
+}
+
+.updateSection p {
+  font-size: 1rem;
+  color: #cccccc;
+}
+
+.socialMedia {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.socialMedia h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #eeeeee;
+}
+
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 1.5rem;
+}
+
+.socialIcons a {
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+
+.socialIcons a:hover {
+  color: #ffcc00;
+}
+
+
+.hero {
+  background-color: #ffe6e6; /* very light red/pink */
+  padding: 2rem 1.5rem;
+  border-radius: 12px;
+  max-width: 800px;
+  margin: 2rem auto;
+  text-align: center;
+  color: #b22222; /* firebrick red for text */
+  font-family: Arial, sans-serif;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #8b0000; /* dark red for paragraph */
+}
+
+
+.popularEventsSection {
+  margin: 3rem auto;
+  max-width: 900px;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.popularEventsHeading {
+  font-size: 2rem;
+  color: #d63333; /* A nice bold red */
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.eventGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.eventCard {
+  background: #fff0f0; /* very light red/pink background */
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgb(214 51 51 / 0.2);
+  transition: transform 0.2s ease;
+}
+
+.eventCard:hover {
+  transform: translateY(-5px);
+}
+
+.eventCard img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+  object-fit: cover;
+  height: 140px;
+}
+
+.eventCard h3 {
+  color: #a32222;
+  font-size: 1.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.eventCard p {
+  font-size: 0.95rem;
+  color: #7a1a1a;
+}
+
+.recommendedHeading {
+  background: linear-gradient(90deg, #ffcccc 0%, #ffe6e6 100%);
+  color: #b71c1c; /* changed from black to deep red */
+  padding: 1rem 2rem;
+  border-left: 6px solid #d94a4a; /* bold red accent on left */
+  font-weight: 800;
+  font-size: 2.2rem;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(217, 74, 74, 0.3);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 400px;
+  margin: 2rem auto;
+  letter-spacing: 1px;
+}
+
+
+.main {
+  background-color: #ffe6f0; /* Light pink */
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+}
+
+.laughterTherapySection {
+  padding: 2rem;
+  background-color: #fff7f0;
+  border-top: 4px solid #ffa07a;
+  border-radius: 10px;
+  margin: 2rem 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.laughterHeading {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #e7543d;
+  margin-bottom: 1.5rem;
+}
+
+.comedyList {
+  list-style-type: none; /* Remove default bullets */
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap; /* Wrap if screen is small */
+  justify-content: center;
+  gap: 1.5rem; /* Space between items */
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.comedyList li {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.comedyList li em {
+  font-style: italic;
+  font-weight: 600;
+  color: #d94a4a;
+}
+
+.comedyList li a {
+  text-decoration: none;
+  color: #e7543d;
+  transition: all 0.3s ease;
+}
+
+.comedyList li a:hover,
+.comedyList li a:focus {
+  text-decoration: underline;
+  color: #b3372f;
+  cursor: pointer;
+}
+
+.imdbSection {
+  text-align: center;
+  background-color: #fdf5e6;
+  padding: 2.5rem 1rem;
+  border-radius: 12px;
+  margin: 3rem 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.07);
+  border: 2px dashed #f5c518;
+}
+
+.imdbHeading {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #f5c518;
+  margin-bottom: 1rem;
+}
+
+.imdbText {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.imdbButton {
+  display: inline-block;
+  background-color: #f5c518;
+  color: #000;
+  font-weight: bold;
+  padding: 0.8rem 2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.imdbButton:hover {
+  background-color: #e4b900;
+}
+
+.cardLink {
+  text-decoration: none;
+  color: inherit;
+}
+.supportItem {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.githubSection {
+  text-align: right;
+  margin-top: 2rem;
+  padding: 0.5rem 1rem;
+  border-top: 1px solid #ccc;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #555;
+}
+
+.githubLink {
+  color: #0366d6;
+  text-decoration: underline;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.githubSection p {
+  margin: 0;
+}
